@@ -1,24 +1,37 @@
-﻿# NX Link
+﻿# NX Link — Quick Guide
 
-Lightweight Android app to browse and download photos, videos, and RAW (.SRW) files from Samsung NX cameras over Wi-Fi (MobileLink) or via an SD card adapter.
+Lightweight, ad-free Android app to view and download photos and videos (including **RAW .SRW** files) from **Samsung NX** cameras via Wi-Fi or directly from an **SD card** using an OTG adapter.
 
-Tested on **Samsung NX500** (may also work on other NX models supporting MobileLink).
+*Tested on Samsung NX500 (may also work on other NX series models with MobileLink).*
 
-## Features
-- Wi-Fi discovery and transfer via MobileLink / UPnP
-- Local SD card reading via SAF (select the DCIM folder on first launch; long-press **Read SD card** to change it)
-- Multi-select with drag-to-select and day-level toggles
-- Background downloads with a progress notification and cancel action
-- Saves files to:
-  - Pictures/NX Photo (JPG)
-  - Pictures/NX Photo raw (.SRW)
-  - Movies/NX Photo (MP4)
-- In-app language switcher: Italian, English, Spanish, French, German
+### 1. Installation
+- Download the `.apk` file and open it on your phone.
+- If prompted, allow installation from *Unknown sources* (and if a generic Play Protect warning appears, tap *More details → Install anyway*).
+- On first launch, grant the requested permissions for local network and notifications (needed to discover the camera and show download progress).
 
-## Usage
-1. **Wi-Fi**: Start MobileLink on the camera, connect your phone to the camera's Wi-Fi network (e.g. AP_NX500), open **NX Link**, and tap **Connect camera**.
-2. **SD card**: Plug in your SD card adapter, tap **Read SD card**, and choose the DCIM folder when prompted.
-3. **Download**: Long-press a photo to select, tap the download icon, and choose **JPG only** or **JPG + RAW**.
+### 2. Language
+- On the home screen, tap the language button in the top-right corner to choose between **Italiano, English, Español, Français, and Deutsch**.
 
-## Building
-Open the project in Android Studio and run **Build -> Build Bundle(s) / APK(s) -> Build APK(s)** (output: pp/build/outputs/apk/debug/app-debug.apk).
+### 3. Wi-Fi Connection (MobileLink)
+- On your camera, start **MobileLink** mode (direct Wi-Fi connection).
+- On your phone, connect to the Wi-Fi network created by the camera (e.g., `AP_NX500`).
+- Open **NX Link** and tap **Connect camera**.
+- *Note:* if your phone asks whether to keep the connection without Internet access, tap **Yes / Keep**.
+
+### 4. Reading from an SD Card (USB-C / OTG Adapter)
+- Plug the SD card adapter into your phone and tap **Read SD card**.
+- On first use, you will be asked to select the camera's **DCIM** folder. Once confirmed, the app will remember it for future sessions.
+- To change the folder later, **long-press** the *Read SD card* button.
+
+### 5. Gallery, Selection & Downloads
+- **Preview & zoom:** tap a photo to open it; swipe left/right to switch photos, pinch or double-tap to zoom.
+- **Multi-select:** long-press a photo to enable selection mode; **drag your finger** across multiple thumbnails to select them in bulk, or tap the **date** to select/deselect the entire day.
+- **Download:** tap the download icon in the top-right corner. If paired RAW files are available, the app will ask whether to download **JPG only** or **JPG + RAW**.
+- **Background downloads:** you can lock the screen or switch apps; a **notification** will show a progress bar and a **Cancel** button.
+- **Back button / gesture:** in the gallery, it first clears the active selection, then returns to the home screen.
+
+### 6. Where to Find Saved Files
+- **JPG:** `Pictures/NX Photo`
+- **RAW (.SRW):** `Pictures/NX Photo raw`
+- **Video:** `Movies/NX Photo`
+- Already downloaded photos display a small checkmark (**✓**) in the bottom-right corner of the grid and are automatically skipped in future downloads.
