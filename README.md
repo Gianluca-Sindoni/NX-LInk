@@ -36,3 +36,12 @@ Lightweight, ad-free Android app to view and download photos and videos from **S
 - **RAW (.SRW):** `Pictures/NX Photo raw` *(SD card mode only)*
 - **Video:** `Movies/NX Photo`
 - Already downloaded photos display a small checkmark (**✓**) in the bottom-right corner of the grid and are automatically skipped in future downloads.
+
+
+
+## Disclaimer & License
+**NX Link** is an independent, unofficial open-source project and is **not** affiliated with, endorsed by, or supported by Samsung Electronics.
+
+This software is provided **"AS IS"**, without warranty of any kind, express or implied. By downloading or using it, you agree that the author is not liable for any data loss, SD card corruption, failed transfers, connection drops, or hardware/firmware issues on your camera or phone. Always back up important files and use reliable cables/adapters.
+
+Released under the **MIT License** (see `LICENSE`).
