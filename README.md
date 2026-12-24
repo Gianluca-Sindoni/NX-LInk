@@ -18,7 +18,7 @@ Lightweight, ad-free Android app to view and download photos and videos from **S
 
 | NX1 (back) | NX500 (top) | Select MobileLink |
 | :---: | :---: | :---: |
-| <img src="nx1.jpg" width="260" alt="NX1 MOBILE button" /> | <img src="nx500.jpg" width="260" alt="NX500 MOBILE button" /> | <img src="mobilelink.jpg" width="260" alt="Select MobileLink on the camera" /> |
+| <img src="nx1.png" width="260" alt="NX1 MOBILE button" /> | <img src="nx500.png" width="260" alt="NX500 MOBILE button" /> | <img src="mobilelink.png" width="260" alt="Select MobileLink on the camera" /> |
 
 2. **Connect phone & open NX Link:** first connect your phone to the camera Wi-Fi (`AP_NX500...` or `AP_NX1...`, keeping the connection without Internet), then open **NX Link** and tap **Connect camera**.
 
