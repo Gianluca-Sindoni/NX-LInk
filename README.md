@@ -18,13 +18,13 @@ Lightweight, ad-free Android app to view and download photos and videos from **S
 
 | NX1 (back) | NX500 (top) | Select MobileLink |
 | :---: | :---: | :---: |
-| <img src="nx1.png" width="220" alt="NX1 MOBILE button" /> | <img src="nx500.png" width="220" alt="NX500 MOBILE button" /> | <img src="mobilelink.png" width="220" alt="Select MobileLink on the camera" /> |
+| <img src="nx1.jpg" width="260" alt="NX1 MOBILE button" /> | <img src="nx500.jpg" width="260" alt="NX500 MOBILE button" /> | <img src="mobilelink.jpg" width="260" alt="Select MobileLink on the camera" /> |
 
-2. **On your phone:** go to **Settings → Wi-Fi** and connect to the camera's network (e.g., `AP_NX500...` or `AP_NX1...`). If Android asks whether to keep the connection without Internet, tap **Yes / Keep**.  
-   <img src="wifi.png" width="220" alt="Connect to camera Wi-Fi" />
+2. **Connect phone & open NX Link:** first connect your phone to the camera Wi-Fi (`AP_NX500...` or `AP_NX1...`, keeping the connection without Internet), then open **NX Link** and tap **Connect camera**.
 
-3. **Open NX Link:** tap **Connect camera** (in the top-right corner you can switch the app language between IT/EN/ES/FR/DE).  
-   <img src="app.png" width="220" alt="Tap Connect camera in NX Link" />
+| 2. Phone Wi-Fi | 3. Open NX Link |
+| :---: | :---: |
+| <img src="wifi.png" width="200" alt="Connect to camera Wi-Fi" /> | <img src="app.png" width="200" alt="Tap Connect camera in NX Link" /> |
 
 * **RAW limitation:** Samsung does not allow transferring **RAW (`.SRW`)** files over Wi-Fi (MobileLink), so Wi-Fi transfers only support **JPG and video**. To download RAW files, use an SD card adapter.
 
