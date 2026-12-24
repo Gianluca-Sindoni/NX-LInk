@@ -14,14 +14,14 @@ Lightweight, ad-free Android app to view and download photos and videos from **S
 
 ### 3. Wi-Fi Connection (MobileLink)
 
-1. **On your camera:** open the Wi-Fi / MOBILE menu and select **MobileLink** (not Remote Viewfinder or Quick Transfer).
-   ![Select MobileLink on the camera](mobilelink.jpg)
+1. **On your camera:** open the Wi-Fi / MOBILE menu and select **MobileLink** (not Remote Viewfinder or Quick Transfer).  
+   <img src="mobilelink.png" width="320" alt="Select MobileLink on the camera" />
 
-2. **On your phone:** go to **Settings → Wi-Fi** and connect to the camera's network (e.g., `AP_NX500...` or `AP_NX1...`). If Android asks whether to keep the connection without Internet, tap **Yes / Keep**.
-   ![Connect to camera Wi-Fi](wifi.png)
+2. **On your phone:** go to **Settings → Wi-Fi** and connect to the camera's network (e.g., `AP_NX500...` or `AP_NX1...`). If Android asks whether to keep the connection without Internet, tap **Yes / Keep**.  
+   <img src="wifi.png" width="220" alt="Connect to camera Wi-Fi" />
 
-3. **Open NX Link:** tap **Connect camera** (in the top-right corner you can switch the app language between IT/EN/ES/FR/DE).
-   ![Tap Connect camera in NX Link](app.png)
+3. **Open NX Link:** tap **Connect camera** (in the top-right corner you can switch the app language between IT/EN/ES/FR/DE).  
+   <img src="app.png" width="220" alt="Tap Connect camera in NX Link" />
 
 * **RAW limitation:** Samsung does not allow transferring **RAW (`.SRW`)** files over Wi-Fi (MobileLink), so Wi-Fi transfers only support **JPG and video**. To download RAW files, use an SD card adapter.
 
