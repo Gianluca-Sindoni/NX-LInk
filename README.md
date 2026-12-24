@@ -14,8 +14,11 @@ Lightweight, ad-free Android app to view and download photos and videos from **S
 
 ### 3. Wi-Fi Connection (MobileLink)
 
-1. **On your camera:** open the Wi-Fi / MOBILE menu and select **MobileLink** (not Remote Viewfinder or Quick Transfer).  
-   <img src="mobilelink.png" width="320" alt="Select MobileLink on the camera" />
+1. **On your camera:** press the physical **MOBILE** button and select **MobileLink** (not Remote Viewfinder or Quick Transfer).
+
+| NX1 (back) | NX500 (top) | Select MobileLink |
+| :---: | :---: | :---: |
+| <img src="nx1.jpg" width="220" alt="NX1 MOBILE button" /> | <img src="nx500.jpg" width="220" alt="NX500 MOBILE button" /> | <img src="mobilelink.jpg" width="220" alt="Select MobileLink on the camera" /> |
 
 2. **On your phone:** go to **Settings → Wi-Fi** and connect to the camera's network (e.g., `AP_NX500...` or `AP_NX1...`). If Android asks whether to keep the connection without Internet, tap **Yes / Keep**.  
    <img src="wifi.png" width="220" alt="Connect to camera Wi-Fi" />
