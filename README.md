@@ -1,6 +1,6 @@
-﻿# NX Link — Quick Guide
+# NX Link — Quick Guide
 
-Lightweight, ad-free Android app to view and download photos and videos (including **RAW .SRW** files) from **Samsung NX** cameras via Wi-Fi or directly from an **SD card** using an OTG adapter.
+Lightweight, ad-free Android app to view and download photos and videos from **Samsung NX** cameras via Wi-Fi, or directly from an **SD card** using an OTG adapter (including **RAW .SRW** files via SD card).
 
 *Tested on Samsung NX500 (may also work on other NX series models with MobileLink).*
 
@@ -17,6 +17,7 @@ Lightweight, ad-free Android app to view and download photos and videos (includi
 - On your phone, connect to the Wi-Fi network created by the camera (e.g., `AP_NX500`).
 - Open **NX Link** and tap **Connect camera**.
 - *Note:* if your phone asks whether to keep the connection without Internet access, tap **Yes / Keep**.
+- *RAW limitation:* Samsung does not allow transferring **RAW (`.SRW`)** files over Wi-Fi (MobileLink), so Wi-Fi transfers only support **JPG and video**. To download RAW files, use an SD card adapter.
 
 ### 4. Reading from an SD Card (USB-C / OTG Adapter)
 - Plug the SD card adapter into your phone and tap **Read SD card**.
@@ -26,12 +27,12 @@ Lightweight, ad-free Android app to view and download photos and videos (includi
 ### 5. Gallery, Selection & Downloads
 - **Preview & zoom:** tap a photo to open it; swipe left/right to switch photos, pinch or double-tap to zoom.
 - **Multi-select:** long-press a photo to enable selection mode; **drag your finger** across multiple thumbnails to select them in bulk, or tap the **date** to select/deselect the entire day.
-- **Download:** tap the download icon in the top-right corner. If paired RAW files are available, the app will ask whether to download **JPG only** or **JPG + RAW**.
+- **Download:** tap the download icon in the top-right corner. When reading from an SD card with paired RAW files available, the app will ask whether to download **JPG only** or **JPG + RAW**.
 - **Background downloads:** you can lock the screen or switch apps; a **notification** will show a progress bar and a **Cancel** button.
 - **Back button / gesture:** in the gallery, it first clears the active selection, then returns to the home screen.
 
 ### 6. Where to Find Saved Files
 - **JPG:** `Pictures/NX Photo`
-- **RAW (.SRW):** `Pictures/NX Photo raw`
+- **RAW (.SRW):** `Pictures/NX Photo raw` *(SD card mode only)*
 - **Video:** `Movies/NX Photo`
 - Already downloaded photos display a small checkmark (**✓**) in the bottom-right corner of the grid and are automatically skipped in future downloads.
